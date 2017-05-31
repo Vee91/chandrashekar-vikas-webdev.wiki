@@ -7,3 +7,12 @@ Problem statement: Many lower level players do not have enough knowledge about h
 
 
 Solution: On this website a player can gain enough knowledge and try out tips given by other experienced players before going into game. Any match ups can be searched and because of the voting system players will know what will work and what won't.
+
+
+Domain objects: In game characters, Matches, Tips on matches
+Users: Anonymous user, Users who add tips and Users who review tips
+
+Goals for users:
+Anonymous user - Search any match up and read tips on how to play any match up before going into game.
+Users who add tips- After a game this user can add a tip for other players to follow.
+Users who review tips - These users can vote on the tips.
