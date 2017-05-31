@@ -1,0 +1,3 @@
+In this project, I am making a website which helps players of a very popular online game - League of Legends. As of today this game has 133 characters that a player can control in game. Every game has 5 players matched against 5 other players. Each match up is different in the sense every character when played against another is played differently.
+
+This website helps new and lower level players by giving them tips and tricks on how to play different match ups. After a game a player who is already registered can go on the website and add tips for other players. Other players can upvote or downvote a tip based on if they like it or not. Different match ups can be searched on the website for ex character A vs character B and tips can be seen before going into game. 
