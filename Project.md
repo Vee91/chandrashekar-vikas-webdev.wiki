@@ -13,6 +13,16 @@ Domain objects: In game characters, Matches, Tips on matches
 Users: Anonymous user, Users who add tips and Users who review tips
 
 Goals for users:
-Anonymous user - Search any match up and read tips on how to play any match up before going into game.
 Users who add tips- After a game this user can add a tip for other players to follow.
-Users who review tips - These users can vote on the tips.
+Users who review tips - Search any match up and read tips on how to play any match up before going into game. These users can vote on the tips.
+
+Relations:
+Between users: 
+A player can add tip or read a tip. If any player likes other players tips then there is an option to follow and check tips posted by that player in the future.
+
+Between user and domain objects:
+User plays a game(domain object). User controls character in game. User adds tips on website.
+User can vote on tips.
+
+Between domain objects:
+Match has characters. Each match up has tips.
