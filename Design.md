@@ -1,1 +1,3 @@
-![class diagram](https://ibb.co/i3OF3Q)
+![class diagram](https://github.com/Vee91/chandrashekar-vikas-webdev/blob/master/public/asadsd.png)
+
+In this project we have 2 kinds of users. Coach and a Trainee. Coach can add tips on match ups and trainees can vote on tips and follow coaches to get all the tips they post on their time line. Champions and tips are domain objects. Each match has multiple champions and each match ups has many tips. Every tip is posted against a certain match up. A player can play more than one game.  These are all the relationships.
